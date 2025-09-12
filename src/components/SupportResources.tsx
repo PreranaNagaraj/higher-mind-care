@@ -27,7 +27,7 @@ const resources = [
     description: "Connect with a counselor through secure messaging",
     availability: "9 AM - 10 PM",
     action: "Start Chat",
-    variant: "calming" as const
+    variant: "ocean" as const
   },
   {
     icon: Calendar,
@@ -35,7 +35,7 @@ const resources = [
     description: "Schedule a one-on-one session with a licensed therapist",
     availability: "Same day available",
     action: "Schedule",
-    variant: "healing" as const
+    variant: "teal" as const
   },
   {
     icon: Users,
@@ -43,7 +43,7 @@ const resources = [
     description: "Connect with peers who understand your experiences",
     availability: "Weekly sessions",
     action: "Join Group",
-    variant: "soft" as const
+    variant: "wave" as const
   },
   {
     icon: BookOpen,
@@ -51,7 +51,7 @@ const resources = [
     description: "Guided exercises, articles, and coping strategies",
     availability: "Always available",
     action: "Explore",
-    variant: "soft" as const
+    variant: "sandy" as const
   },
   {
     icon: Headphones,
@@ -59,7 +59,7 @@ const resources = [
     description: "Guided sessions to help manage stress and anxiety",
     availability: "On-demand",
     action: "Listen",
-    variant: "soft" as const
+    variant: "coral" as const
   }
 ];
 
@@ -129,7 +129,7 @@ const SupportResources = () => {
         <div className="mt-12 text-center">
           <div className="bg-muted/50 rounded-lg p-6 max-w-4xl mx-auto">
             <div className="flex items-center justify-center gap-2 mb-4">
-              <Shield className="h-6 w-6 text-trust" />
+              <Shield className="h-6 w-6 text-ocean" />
               <span className="font-medium text-foreground">Your Privacy is Protected</span>
             </div>
             <p className="text-muted-foreground">

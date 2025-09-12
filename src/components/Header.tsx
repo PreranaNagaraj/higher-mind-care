@@ -10,8 +10,8 @@ const Header = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Heart className="h-8 w-8 text-healing" />
-            <span className="text-xl font-bold text-foreground">MindSupport</span>
+            <Heart className="h-8 w-8 text-teal" />
+            <span className="text-xl font-bold text-foreground bg-gradient-to-r from-ocean to-teal bg-clip-text text-transparent">MindWave</span>
           </div>
           
           <nav className="hidden md:flex items-center gap-6">

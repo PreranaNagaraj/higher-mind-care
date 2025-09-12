@@ -1,6 +1,6 @@
 import { Button } from "./ui/button";
 import { Heart, MessageCircle, Shield } from "lucide-react";
-import heroImage from "@/assets/mental-health-hero.jpg";
+import heroImage from "@/assets/beach-wellness-hero.jpg";
 
 const Hero = () => {
   return (
@@ -9,7 +9,7 @@ const Hero = () => {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroImage} 
-          alt="Peaceful mental wellness background" 
+          alt="Peaceful beach waves for mental wellness" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/60"></div>
@@ -18,15 +18,15 @@ const Hero = () => {
       <div className="container mx-auto px-4 py-20 relative z-10">
         <div className="max-w-2xl animate-fade-in">
           <div className="flex items-center gap-2 mb-6">
-            <Heart className="h-6 w-6 text-healing" />
+            <Heart className="h-6 w-6 text-teal" />
             <span className="text-sm font-medium text-muted-foreground uppercase tracking-wide">
-              Mental Health Support
+              MindWave Wellness
             </span>
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6 leading-tight">
-            You're Not Alone in
-            <span className="text-primary block mt-2">Your Journey</span>
+            Ride the Wave to
+            <span className="bg-gradient-to-r from-ocean to-teal bg-clip-text text-transparent block mt-2">Better Wellbeing</span>
           </h1>
           
           <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
@@ -35,11 +35,11 @@ const Hero = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
-            <Button size="lg" variant="calming" className="text-lg px-8">
+            <Button size="lg" variant="ocean" className="text-lg px-8">
               <MessageCircle className="h-5 w-5 mr-2" />
-              Start Conversation
+              Start Your Journey
             </Button>
-            <Button size="lg" variant="soft" className="text-lg px-8">
+            <Button size="lg" variant="wave" className="text-lg px-8">
               <Shield className="h-5 w-5 mr-2" />
               Explore Resources
             </Button>
@@ -51,11 +51,11 @@ const Hero = () => {
               <div className="text-sm text-muted-foreground">Crisis Support</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl font-bold text-healing mb-1">Safe</div>
+              <div className="text-2xl font-bold text-teal mb-1">Safe</div>
               <div className="text-sm text-muted-foreground">Confidential</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl font-bold text-calming mb-1">Free</div>
+              <div className="text-2xl font-bold text-sandy mb-1">Free</div>
               <div className="text-sm text-muted-foreground">For Students</div>
             </div>
           </div>

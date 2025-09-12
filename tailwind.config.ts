@@ -47,19 +47,24 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        calming: {
-          DEFAULT: "hsl(var(--calming))",
-          light: "hsl(var(--calming-light))",
+        ocean: {
+          DEFAULT: "hsl(var(--ocean))",
+          light: "hsl(var(--ocean-light))",
         },
-        healing: {
-          DEFAULT: "hsl(var(--healing))",
-          light: "hsl(var(--healing-light))",
+        teal: {
+          DEFAULT: "hsl(var(--teal))",
+          light: "hsl(var(--teal-light))",
         },
-        trust: {
-          DEFAULT: "hsl(var(--trust))",
-          light: "hsl(var(--trust-light))",
+        sandy: {
+          DEFAULT: "hsl(var(--sandy))",
+          dark: "hsl(var(--sandy-dark))",
         },
-        warmth: "hsl(var(--warmth))",
+        wave: {
+          DEFAULT: "hsl(var(--wave))",
+          light: "hsl(var(--wave-light))",
+        },
+        coral: "hsl(var(--coral))",
+        seaglass: "hsl(var(--seaglass))",
         crisis: "hsl(var(--crisis))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",

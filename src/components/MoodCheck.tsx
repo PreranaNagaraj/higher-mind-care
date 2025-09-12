@@ -8,21 +8,21 @@ const moodOptions = [
     icon: Smile, 
     label: "Great", 
     value: "great", 
-    color: "text-healing",
+    color: "text-teal",
     description: "I'm feeling positive and energetic"
   },
   { 
     icon: Meh, 
     label: "Okay", 
     value: "okay", 
-    color: "text-calming",
+    color: "text-ocean",
     description: "I'm doing alright, nothing special"
   },
   { 
     icon: Frown, 
     label: "Struggling", 
     value: "struggling", 
-    color: "text-warmth",
+    color: "text-coral",
     description: "I'm having a tough time"
   },
   { 
@@ -51,12 +51,12 @@ const MoodCheck = () => {
         <div className="container mx-auto px-4">
           <Card className="max-w-md mx-auto text-center animate-fade-in">
             <CardContent className="pt-6">
-              <Heart className="h-12 w-12 text-healing mx-auto mb-4" />
+              <Heart className="h-12 w-12 text-teal mx-auto mb-4" />
               <h3 className="text-xl font-semibold mb-2">Thank you for sharing</h3>
               <p className="text-muted-foreground mb-4">
                 Your wellbeing matters. Based on your mood, here are some personalized resources.
               </p>
-              <Button variant="calming" className="w-full">
+              <Button variant="ocean" className="w-full">
                 View Recommendations
               </Button>
             </CardContent>
@@ -114,7 +114,7 @@ const MoodCheck = () => {
             <Button 
               onClick={handleSubmit} 
               disabled={!selectedMood}
-              variant="calming"
+              variant="ocean"
               className="w-full"
             >
               Submit Check-In
