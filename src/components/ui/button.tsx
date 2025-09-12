@@ -15,6 +15,10 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        calming: "bg-calming text-white hover:bg-calming/90 shadow-lg",
+        healing: "bg-healing text-white hover:bg-healing/90 shadow-lg",
+        crisis: "bg-crisis text-white hover:bg-crisis/90 shadow-lg animate-gentle-pulse",
+        soft: "bg-calming-light text-calming border border-calming/20 hover:bg-calming hover:text-white",
       },
       size: {
         default: "h-10 px-4 py-2",

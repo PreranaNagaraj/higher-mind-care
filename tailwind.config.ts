@@ -47,6 +47,20 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        calming: {
+          DEFAULT: "hsl(var(--calming))",
+          light: "hsl(var(--calming-light))",
+        },
+        healing: {
+          DEFAULT: "hsl(var(--healing))",
+          light: "hsl(var(--healing-light))",
+        },
+        trust: {
+          DEFAULT: "hsl(var(--trust))",
+          light: "hsl(var(--trust-light))",
+        },
+        warmth: "hsl(var(--warmth))",
+        crisis: "hsl(var(--crisis))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -80,10 +94,39 @@ export default {
             height: "0",
           },
         },
+        "fade-in": {
+          from: {
+            opacity: "0",
+          },
+          to: {
+            opacity: "1",
+          },
+        },
+        "slide-up": {
+          from: {
+            opacity: "0",
+            transform: "translateY(30px)",
+          },
+          to: {
+            opacity: "1",
+            transform: "translateY(0)",
+          },
+        },
+        "gentle-pulse": {
+          "0%, 100%": {
+            opacity: "1",
+          },
+          "50%": {
+            opacity: "0.8",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-in": "fade-in 0.6s ease-out",
+        "slide-up": "slide-up 0.8s ease-out",
+        "gentle-pulse": "gentle-pulse 2s ease-in-out infinite",
       },
     },
   },
